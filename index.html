@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joshua — Software Engineer (React · Node · TypeScript)</title>
+  <meta name="description" content="Joshua — Software engineer building scalable web apps and developer tooling. View projects, resume, and contact." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Add OG tags and JSON-LD as needed -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">Joshua</a>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Joshua — Software Engineer</h1>
+        <p class="tagline">I build data-driven, resilient web apps and developer tooling using React, TypeScript, and Node.</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" id="download-resume" href="resume.pdf" download>Download 1‑page Resume</a>
+          <a class="btn ghost" href="#projects">See projects</a>
+          <a class="btn inline" id="view-source" href="https://github.com/joshuajk7" target="_blank">View source on GitHub</a>
+        </div>
+
+        <ul class="trust-strip" aria-hidden="true">
+          <li>React · TypeScript · Node</li>
+          <li id="github-stats">GitHub: — repos</li>
+          <li>Open to relocation / remote</li>
+        </ul>
+      </div>
+
+      <div class="hero-media" aria-hidden="true">
+        <!-- Consider embedding a subtle live demo or screenshot, or Framer Motion animation -->
+        <div class="screenshot-card">Featured project thumbnail</div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Featured Projects</h2>
+      <div id="featured-projects" class="grid"></div>
+      <p class="section-note">All projects have live demos and source code links.</p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Languages</h3>
+          <p>TypeScript, JavaScript, Python</p>
+        </div>
+        <div>
+          <h3>Frameworks & Tools</h3>
+          <p>React, Next.js, Node, Express, Postgres, Docker</p>
+        </div>
+        <div>
+          <h3>Other</h3>
+          <p>Testing, CI/CD, Observability, GraphQL</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="container section">
+      <h2>Interactive Résumé</h2>
+      <div id="resume-viewer" class="resume-viewer" aria-live="polite">
+        Loading résumé…
+      </div>
+      <div class="resume-actions">
+        <button id="resume-filter-skills" class="btn">Filter by skill</button>
+        <a class="btn" href="resume.pdf" download>Download PDF</a>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p>If you’re hiring, I’d love to chat. <a href="mailto:you@example.com">you@example.com</a> • <a href="https://www.linkedin.com/in/yourprofile">LinkedIn</a></p>
+      <a class="btn primary" href="https://calendly.com/your-scheduling-link" target="_blank">Schedule 15 min</a>
+    </section>
+
+    <footer class="site-footer container">
+      <small>© Joshua — Built with care · <a href="/about">About</a></small>
+    </footer>
+  </main>
+
+  <script src="scripts.js" defer></script>
+  <script src="resume-viewer.js" defer></script>
+</body>
+</html>

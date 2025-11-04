@@ -1,0 +1,29 @@
+{
+  "basics": {
+    "name": "Joshua",
+    "label": "Software Engineer",
+    "summary": "I build data-driven, resilient web apps and developer tooling using React, TypeScript, and Node."
+  },
+  "work": [
+    {
+      "organization": "Acme Co",
+      "position": "Software Engineer",
+      "startDate": "2023-04",
+      "endDate": "2024-11",
+      "highlights": [
+        "Built a telemetry system which reduced MTTD by 60%",
+        "Improved page load times by 45% through performance optimizations"
+      ]
+    },
+    {
+      "organization": "Startup X",
+      "position": "Full-stack Engineer",
+      "startDate": "2021-05",
+      "endDate": "2023-03",
+      "highlights": [
+        "Led migration from monolith to microservices",
+        "Implemented CI/CD and improved release cadence"
+      ]
+    }
+  ]
+}
